@@ -1,0 +1,4 @@
+Rust is a systems programming language.
+I learn rust every day.
+Java experience helps.
+学习 Rust，每天三十分钟。
