@@ -7,7 +7,11 @@ struct Task {
     done: bool,
 }
 fn new_task(id: u32, title: &str) -> Task {
-    todo!()
+    Task {
+        id,
+        title: title.to_string(),
+        done: false,
+    }
 }
 
 fn main() {

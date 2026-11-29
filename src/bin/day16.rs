@@ -5,7 +5,7 @@ struct Task {
 }
 impl Task {
     fn finish(&mut self) {
-        todo!()
+        self.done = true;
     }
 }
 

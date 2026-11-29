@@ -1,7 +1,11 @@
 // 第 3 天：函数与表达式
 // 阅读 lessons/day03.md 后完成 todo!。不要修改已有验收测试。
 fn maximum(a: i32, b: i32) -> i32 {
-    todo!()
+    if a > b {
+        a
+    } else {
+        b
+    }
 }
 
 fn main() {

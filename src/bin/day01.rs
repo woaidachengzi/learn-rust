@@ -1,7 +1,7 @@
 // 第 1 天：Hello 与 Cargo
 // 阅读 lessons/day01.md 后完成 todo!。不要修改已有验收测试。
 fn greeting() -> String {
-    todo!("返回 Hello, Rust!")
+    "Hello, Rust!".to_string()
 }
 
 fn main() {

@@ -1,7 +1,7 @@
 // 第 10 天：Copy 与 Clone
 // 阅读 lessons/day10.md 后完成 todo!。不要修改已有验收测试。
 fn duplicate(text: String) -> (String, String) {
-    todo!()
+    (text.clone(), text)
 }
 
 fn main() {

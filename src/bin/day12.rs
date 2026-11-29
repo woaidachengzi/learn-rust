@@ -1,7 +1,7 @@
 // 第 12 天：可变借用
 // 阅读 lessons/day12.md 后完成 todo!。不要修改已有验收测试。
 fn emphasize(text: &mut String) {
-    todo!()
+    *text += "!";
 }
 
 fn main() {

@@ -1,7 +1,7 @@
 // 第 11 天：不可变借用
 // 阅读 lessons/day11.md 后完成 todo!。不要修改已有验收测试。
 fn byte_length(text: &str) -> usize {
-    todo!()
+    text.len()
 }
 
 fn main() {

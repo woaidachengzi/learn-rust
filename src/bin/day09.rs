@@ -1,7 +1,8 @@
 // 第 9 天：move
 // 阅读 lessons/day09.md 后完成 todo!。不要修改已有验收测试。
 fn move_message() -> String {
-    todo!()
+    let message = String::from("moved");
+    message
 }
 
 fn main() {

@@ -1,7 +1,17 @@
 // 第 14 天：借用复习
 // 阅读 lessons/day14.md 后完成 todo!。不要修改已有验收测试。
 fn longest_title(titles: &[String]) -> Option<&str> {
-    todo!()
+    let mut longest = "";
+    for title in titles {
+        if title.len() > longest.len() {
+            longest = title;
+        }
+    }
+    if longest.is_empty() {
+        None
+    } else {
+        Some(longest)
+    }
 }
 
 fn main() {

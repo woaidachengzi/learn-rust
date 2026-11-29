@@ -1,7 +1,11 @@
 // 第 4 天：match 分支
 // 阅读 lessons/day04.md 后完成 todo!。不要修改已有验收测试。
 fn label(n: i32) -> &'static str {
-    todo!()
+    match n {
+        0 => "zero",
+        1 => "one",
+        _ => "other",
+    }
 }
 
 fn main() {
